@@ -141,5 +141,5 @@ The dashboard will open automatically at `http://localhost:8501`.
 ## Team & Acknowledgments
 
 * **Competition:** Avishkar Research Competition
-* **Contributors:** Joswin Eugine Dsouza
+* **Contributors:** Joswin Eugine Dsouza, Pratiksha Patil
 * **License:** Open for academic and research use.
