@@ -13,6 +13,7 @@ st.set_page_config(
     initial_sidebar_state="expanded",
 )
 
+// comment this section if u wnat to connect gith hub within the website 
 st.markdown(
     """
     <style>
