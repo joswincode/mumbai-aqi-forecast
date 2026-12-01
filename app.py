@@ -13,6 +13,19 @@ st.set_page_config(
     initial_sidebar_state="expanded",
 )
 
+st.markdown(
+    """
+    <style>
+    /* Hide top-right GitHub icon, Fork/Share toolbar, and menu */
+    #MainMenu {visibility: hidden;}
+    [data-testid="stToolbar"] {display: none !important;}
+    [data-testid="stStatusWidget"] {display: none !important;}
+    footer {display: none !important;}
+    </style>
+    """,
+    unsafe_allow_html=True,
+)
+
 # --- CUSTOM CSS FOR PROFESSIONAL DARK DASHBOARD ---
 st.markdown(
     """
@@ -625,3 +638,5 @@ if raw_df is not None:
             title="Year × Month Mean AQI Heatmap",
         )
         st.plotly_chart(style_plotly(fig_hm, height=440), use_container_width=True)
+
+
