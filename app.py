@@ -14,18 +14,18 @@ st.set_page_config(
 )
 
 # comment this section if u wnat to connect gith hub within the website 
-st.markdown(
-    """
-    <style>
-    /* Hide top-right GitHub icon, Fork/Share toolbar, and menu */
-    #MainMenu {visibility: hidden;}
-    [data-testid="stToolbar"] {display: none !important;}
-    [data-testid="stStatusWidget"] {display: none !important;}
-    footer {display: none !important;}
-    </style>
-    """,
-    unsafe_allow_html=True,
-)
+# st.markdown(
+#     """
+#     <style>
+#     /* Hide top-right GitHub icon, Fork/Share toolbar, and menu */
+#     #MainMenu {visibility: hidden;}
+#     [data-testid="stToolbar"] {display: none !important;}
+#     [data-testid="stStatusWidget"] {display: none !important;}
+#     footer {display: none !important;}
+#     </style>
+#     """,
+#     unsafe_allow_html=True,
+# )
 
 # --- CUSTOM CSS FOR PROFESSIONAL DARK DASHBOARD ---
 st.markdown(
